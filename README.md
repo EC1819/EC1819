@@ -1,51 +1,58 @@
 # Hi, I'm Manny
-**CS @ Northeastern University (Khoury) · Class of 2028 · 3.89 GPA**
 
-I build things people can actually use, from full-stack web apps to machine learning projects. Right now I'm focused on **applied ML and backend engineering**, and I'm looking for a **January–June 2027 co-op**.
+I'm Emmanuel Canizales, a computer science student at **Northeastern University** (Khoury, class of 2028, 3.89 GPA), based in Boston.
 
-- Currently: Machine Learning and Human-Computer Interaction at Northeastern
-- I like the math behind ML: linear algebra, probability, and stats
-- Outside of code: bodybuilding, rock climbing, hiking, cooking (which is why my biggest project is a fitness tracker)
-- Reach me: [LinkedIn](https://www.linkedin.com/in/emmanuel-canizales) · canizales.e@northeastern.edu
+Most of my projects start with something from my own life. I lift and climb, so I built the training journal I wanted to use. I got curious about how a climber learns a route, so I'm teaching a virtual one. I made a small game for my siblings, and that turned into four versions of tic-tac-toe.
 
----
+What I like most is **software that makes its own choices**, and then checking honestly whether those choices are any good.
 
-## Featured projects
+## What I'm building
 
-### [Fitness Tracker](https://github.com/EC1819/Fitness-Tracker) · [Live demo](https://fitness-tracker-bvkm.onrender.com)
-A full-stack, mobile-first app for logging workouts and body measurements. It calculates body fat % (U.S. Navy method) and FFMI.
-- React frontend → Spring Boot REST API (9 endpoints) → PostgreSQL
-- 4-table relational schema with Flyway migrations and CHECK constraints
-- JUnit and Mockito tests, including a regression test for a bug from my original terminal version
-- Deployed with Docker on Render, with the database on Neon
+### [Virtual Climber](https://github.com/EC1819/virtual-climber)
 
-`React` `Java` `Spring Boot` `PostgreSQL` `Docker`
+A simulated climber that tries a wall, falls, and gets better. It started with an evolutionary algorithm. Now two small neural networks give it one attempt at a wall it has never seen.
+
+- After practicing on its own falls, it finished **80% of climbs on new walls, up from 72%** (448 climbs, tested once on walls nothing had used before)
+- You can change its height, weight and hand strength, and watch how the climb changes
+
+`Python` `PyTorch` `NumPy` `pygame`
+
+### [Fitness Tracker](https://github.com/EC1819/Fitness-Tracker)
+
+My private journal for lifting and climbing, built for my phone. It has a live workout logger, a climbing log, weekly check-ins and my training plan.
+
+- **Claude can read my logs and suggest plan changes, but only I can approve them.** The backend also refuses any suggestion that raises the load on an exercise where I recently logged pain
+- React, a Spring Boot API with 30 endpoints, PostgreSQL, JWT login, and an MCP server with OAuth sign-in
+- More than 500 backend tests
+
+`Java` `Spring Boot` `React` `PostgreSQL` `Docker` `MCP`
 
 ### [Radio Signal Classifier](https://github.com/EC1819/radio-signal-classifier)
-Classifies 11 radio modulation types from 220,000 raw I/Q signals (DeepSig RadioML 2016.10A).
-- Engineered 12 amplitude, phase, and frequency features from the raw samples
-- Compared 5 models with stratified 5-fold cross-validation; the random forest hit **50% test accuracy (5.5× baseline)** and **~83% on high-SNR signals**
-- Wrote logistic regression with gradient descent from scratch in NumPy; it matches scikit-learn on 99.8% of predictions
-- Serves predictions through a FastAPI endpoint with input validation and pytest tests
 
-`Python` `scikit-learn` `NumPy` `FastAPI` `pytest`
+Recognizes 11 types of radio signals from raw samples, and says "uncertain" when it isn't sure.
 
-### [Tic-Tac-Toe with an unbeatable AI](https://github.com/EC1819/Web-Version-of-Tic-Tac-Toe)
-A browser game where the computer opponent uses the minimax algorithm, so it never loses.
+- **56.3% accuracy across all noise levels and 87.9% on clear signals** (guessing gets 9.1%). Better features raised it from 50.0%, not a fancier model
+- I also wrote logistic and softmax regression from scratch in NumPy to understand the math
 
-`JavaScript` `HTML` `CSS`
+`Python` `scikit-learn` `NumPy` `FastAPI`
 
-### [Ultimate Tic-Tac-Toe](https://github.com/EC1819/Ultimate-Tic-Tac-Toe)
-A 9-board version of tic-tac-toe I built for my brother without AI tools. Refactoring cut it from about 1,000 lines to about 300.
+### Tic-tac-toe, four times
 
-`Java`
+I made the first one for my siblings and kept going: [terminal](https://github.com/EC1819/Tic-Tac-Toe) → [browser](https://github.com/EC1819/Web-Version-of-Tic-Tac-Toe) → [Ultimate, for my brother](https://github.com/EC1819/Ultimate-Tic-Tac-Toe) → [Ultimate in the browser](https://github.com/EC1819/web-ultimate-tic-tac-toe), with an AI that searches ahead for one second per move.
 
----
+**[Play the latest one here](https://ec1819.github.io/web-ultimate-tic-tac-toe/)**
 
-## Tech Stack
+`Java` `JavaScript` `HTML/CSS`
 
-**Languages:** Java · Python · JavaScript · SQL · C · HTML/CSS
+## Tools I use
 
-**Frameworks & libraries:** Spring Boot · React · scikit-learn · FastAPI · pandas · NumPy · Matplotlib
+- **Languages:** Java, Python, JavaScript, SQL, C, C++
+- **Machine learning:** PyTorch, scikit-learn, NumPy, pandas, Matplotlib
+- **Web and backend:** Spring Boot, React, FastAPI, PostgreSQL, Flyway, Docker
+- **Testing:** JUnit, Mockito, pytest
 
-**Tools:** Git · Docker · PostgreSQL · Flyway · JUnit · Mockito · pytest · IntelliJ IDEA · PyCharm · Linux
+## Away from the keyboard
+
+Bodybuilding, powerlifting, rock climbing, hiking and cooking.
+
+**Say hi:** [LinkedIn](https://www.linkedin.com/in/emmanuel-canizales) · [canizales.e@northeastern.edu](mailto:canizales.e@northeastern.edu)
